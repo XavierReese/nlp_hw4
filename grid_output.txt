@@ -1,0 +1,449 @@
+------------ k = 10, temp = 0.7 -------------- 
+
+-- 0 --
+Rick grew up in a troubled household. He grew up in a small town in a very conservative family. He grew up in an affluent suburb. He grew up in a small town in a very conservative family. He grew up in an affluent
+
+-- 1 --
+Laverne needs to prepare something for her friend's party.
+
+The first thing she does with her is get her boyfriend to go to the party.
+
+"I'm going to go get her and we're going to go to the party. I
+
+-- 2 --
+Sarah had been dreaming of visiting Europe for years.
+
+"I had a lot of fun," she says, laughing. "I was so excited to see all the things I could do. I was just so grateful that we had so much fun
+
+-- 3 --
+Gina was worried the cookie dough in the tube would be gross. "You have to know what you're getting into," she said. "You can't just eat a bowl of this, and you can't just get it out of your mouth."
+
+But
+
+-- 4 --
+It was  my final performance in marching band. I was in a group of about five and was very excited about marching. I was in a band that was doing the same thing, and I was doing a lot of marching. It was a big
+
+-- 5 --
+Jim found an old disposable camera in the bottom of his junk drawer.
+
+"What a great idea," he said. "It's like a new way of watching television."
+
+That's why he bought his own camera and put it in his trunk.
+
+
+-- 6 --
+Ron started his new job as a landscaper today. He's a huge proponent of the idea of using trees to provide shade.
+
+"I've always said that trees are a great way to make a difference in the environment," he said. "
+
+-- 7 --
+John and Billy became very skilled at beer pong. They had a lot of fun making their own, and it was a good way to spend the summer.
+
+"We had a good time. Our friends were all great, and they were good
+
+-- 8 --
+Caroline was a student in medical school.
+
+The car was spotted at a school parking lot in the area of North and South Stages.
+
+Police are still looking for the driver.
+
+Anyone who sees the car, or
+
+-- 9 --
+Trish hated the outdoors. She was a big outdoorsman, but she didn't enjoy the outdoors. So she had a lot of problems with the outdoors. She was a big outdoorsman, but she didn't enjoy the outdoors
+------------ k = 10, temp = 1 -------------- 
+
+-- 0 --
+Rick grew up in a troubled household. But he grew up in an abusive household, and he had no idea why.
+
+"I had no idea how to make things work," he says. "I don't remember anything about living
+
+-- 1 --
+Laverne needs to prepare something for her friend's party. The only thing she's going to want is a little bit of time to relax. "What about my friends?" she asks, taking her hand in hers. She's not sure if she wants to
+
+-- 2 --
+Sarah had been dreaming of visiting Europe for years. It was one of the things I had done before she had been born. She had come to the UK as a child. Her mother had given birth to a daughter. Her father had gone out of
+
+-- 3 --
+Gina was worried the cookie dough in the tube would be gross. The food was a bit thick, but she thought it would make a nice cookie. But she knew she had no idea how long the tube was. And the food was a bit too small, so
+
+-- 4 --
+It was  my final performance in marching band. I'm still going strong but the marching band was so nice.
+
+When did you start to get into marching bands? I got to start marching at about age 17. I started marching at age
+
+-- 5 --
+Jim found an old disposable camera in the bottom of his junk drawer. "It's just a nice old fashioned camera," she told him. "I'm really impressed with the size of this one, it's really small. It has a very high quality lens. It
+
+-- 6 --
+Ron started his new job as a landscaper today.
+
+"I've been doing that job my whole career," he said.
+
+The first time he saw a young black woman, she was in her 30s.
+
+"I'm
+
+-- 7 --
+John and Billy became very skilled at beer pong. Billy had been in the Army for a couple of years, so he was pretty good with the game but he'd only been out of the Army two years and he'd never done any real training.
+
+-- 8 --
+Caroline was a student in medical school.
+
+"It was just a really good job," he said. "It was fun and it was really fun for everyone involved."
+
+It didn't end there.
+
+The next day
+
+-- 9 --
+Trish hated the outdoors. He hated it when he was out and about, and he hated going out. "It didn't help my relationship with the outdoors," he says.
+
+And then, he says, "You
+------------ k = 10, temp = 1.3 -------------- 
+
+-- 0 --
+Rick grew up in a troubled household. She was a single mother of three young, single-parent boys. She didn't like being left to raise her kids in a dysfunctional household, which she says she found distorting and unfair. In
+
+-- 1 --
+Laverne needs to prepare something for her friend's party. He's the kind of guy that gets the best of his teammates. It seems like a great idea, though I have reservations about the way that they're dressed, but it would be awesome to see
+
+-- 2 --
+Sarah had been dreaming of visiting Europe for years.
+
+She said the prospect of a trip to Europe had not changed her but had changed the whole family.
+
+'She's been in Europe and she's been in the Middle East, so
+
+-- 3 --
+Gina was worried the cookie dough in the tube would be gross. She took the cookie dough and ate it to try the cream cheese.
+
+Then it turned out the cream cheese tasted really great. The cookies tasted a bit more like butter but that wasn't really
+
+-- 4 --
+It was  my final performance in marching band. It was the first time I ever felt that my head was moving and that I was in a place where I could perform without any fear, without worrying about the consequences and just to get on that stage
+
+-- 5 --
+Jim found an old disposable camera in the bottom of his junk drawer. He went looking and picked up a few other old cameras he had found. The ones he'd found in that closet looked like old film negatives with a couple of small black dots and two big black dots
+
+-- 6 --
+Ron started his new job as a landscaper today.
+
+As part of the program, she was asked to work at the company she'd founded. "You could see the change in their culture. I'm so proud to see that."
+
+
+
+-- 7 --
+John and Billy became very skilled at beer pong. I was just trying to learn the trade so I was able to get a little bit of an appreciation for beer."
+
+In the early 2000s, the pair decided to open Brewhouse in San
+
+-- 8 --
+Caroline was a student in medical school. When he was a kid, he was the only girl who knew how to use a car. She was an avid motorcyclist, but she had never driven one before and wasn't able to get
+
+-- 9 --
+Trish hated the outdoors.
+
+"They are the most violent and brutal animals in the entire world! They do the best they can, but I don't care, they can go to the bathroom. It is not fun
+------------ k = 20, temp = 0.7 -------------- 
+
+-- 0 --
+Rick grew up in a troubled household. He's a former Marine. He's a former Marine. He's a former Marine. He's a former Marine. He's a former Marine. He's a former Marine. He's a former
+
+-- 1 --
+Laverne needs to prepare something for her friend's party. She's just trying to be a friend to everyone, especially her new friend. But she's also trying to be a good neighbor, and she's trying to find a way to get along with everyone
+
+-- 2 --
+Sarah had been dreaming of visiting Europe for years. But she was finally able to find a place to live, and she wanted to come to the US.
+
+She was a good girl, she said, but she was also a very hard worker
+
+-- 3 --
+Gina was worried the cookie dough in the tube would be gross.
+
+"You can do it and it will be a happy cookie," she told the judge.
+
+The judge heard Gina was told the dough would be delivered to her home in the morning and
+
+-- 4 --
+It was  my final performance in marching band. I felt like I had been given a chance."
+
+The band was formed in 2006 by former band member Dave Blyth and their first member, the late Bobbie Taylor. The band has
+
+-- 5 --
+Jim found an old disposable camera in the bottom of his junk drawer. It worked. He took a picture of it and put it on his phone. Then he went to work.
+
+"I didn't have a camera for a while," he says. "I
+
+-- 6 --
+Ron started his new job as a landscaper today. Now the house is filled with a few hundred dollars of new furniture and equipment.
+
+"There's no one here who doesn't love the old house," says Jeff. "The place is very
+
+-- 7 --
+John and Billy became very skilled at beer pong.
+
+"I think they went crazy with how they played their game," Billy said.
+
+"They were very good at using the puck, their puck control and their puck control was very good
+
+-- 8 --
+Caroline was a student in medical school.
+
+She told police she was driving home from a party when she heard a loud bang.
+
+The woman, who was not identified, said her car was hit in the head with a truck
+
+-- 9 --
+Trish hated the outdoors.
+
+"I'm not a professional outdoorsman," she said, "but I love to do things."
+
+"I don't need to do anything. It's not like I'm going
+------------ k = 20, temp = 1 -------------- 
+
+-- 0 --
+Rick grew up in a troubled household. He grew up in North Dakota and was raised there by his father and grandparents. He began attending school in the summer of '89, attended the University of North Dakota's Institute of Public Policy and received
+
+-- 1 --
+Laverne needs to prepare something for her friend's party. When he comes to talk to her (for the first time since they met), she tells him that she didn't see him after she said she would be out of town on Sunday. She wants him
+
+-- 2 --
+Sarah had been dreaming of visiting Europe for years. The idea of going in was a great experience, especially to be part of such an adventure. In the end she felt quite safe, although she didn't quite know all the details. Her family knew
+
+-- 3 --
+Gina was worried the cookie dough in the tube would be gross. And if you're really into those kinds of stuff, you should try something like this. But this is one cookie dough cookie dough cookie. It's a lot more moist and softer and it's just
+
+-- 4 --
+It was  my final performance in marching band. It was my last in marching band in a very bad way. I wanted to leave my house, go to work, eat breakfast at a McDonald's, go to a movie, go to the cinema
+
+-- 5 --
+Jim found an old disposable camera in the bottom of his junk drawer. He didn't like it, but he couldn't imagine how anyone would go through all this trouble. He found it in a nearby store, and went out there and shot every single one of the 50
+
+-- 6 --
+Ron started his new job as a landscaper today. And he's been working a lot of hard on the landscaping and building his own home in the city. He's also got a business.
+
+He's the kind of business person who,
+
+-- 7 --
+John and Billy became very skilled at beer pong. They would sit in the back, play with their beer pong sticks while Billy was out with a friend while I was in the house, playing with them beer pong sticks. The first time we
+
+-- 8 --
+Caroline was a student in medical school. She worked for the United States Army from 1942 to 1945, when she was assigned to the Eighth U.S. Infantry Brigade. In May 1947 her husband passed away.
+
+In April of that
+
+-- 9 --
+Trish hated the outdoors. She didn't like the kids, but she loved the kids and she just wanted to be with the children.
+
+"You know, there are a lot of things I want kids to know about
+------------ k = 20, temp = 1.3 -------------- 
+
+-- 0 --
+Rick grew up in a troubled household. He worked for a company that was trying to fix a defective phone. He spent much of his childhood working for an illegal drug cartel that was selling drugs. He is among many who see a rise in
+
+-- 1 --
+Laverne needs to prepare something for her friend's party. But she's not going through a similar process when she arrives at home in New Hampshire, says David S. Cohen, chief executive officer at The Coalition for Humane Humane Rights. She is trying to help
+
+-- 2 --
+Sarah had been dreaming of visiting Europe for years.
+
+She told The Associated Press at the time: 'A friend once told me it would never work. It would never work.' She moved from the United States at the age of 18 and started
+
+-- 3 --
+Gina was worried the cookie dough in the tube would be gross. She didn't have anyone to watch or pay attention to that was her way. Her mom gave her a few more crumbs and they got her to eat. She was so relieved.
+
+When
+
+-- 4 --
+It was  my final performance in marching band. It was my personal goal in terms of not giving up my career and just taking my time to do all things, because, like I said, the music is my biggest passion, and I just didn
+
+-- 5 --
+Jim found an old disposable camera in the bottom of his junk drawer. I found it in this very back alley."
+
+"You found that in my junk drawer? Did they come across the camera?"
+
+The two girls walked in through the back window and up
+
+-- 6 --
+Ron started his new job as a landscaper today.
+
+"A big part of my job is to be helpful and to keep things on top of what's on your table because we often get a lot of questions," she said.
+
+
+When
+
+-- 7 --
+John and Billy became very skilled at beer pong. It's been there for more than 20 years now."
+
+The pair first became involved in a local business when Mr Smith was a teenager. They sold their first-ever house in New Hampshire and
+
+-- 8 --
+Caroline was a student in medical school. She'd spent about four decades in public health before she'd met her first boyfriend at 16. She was a socialite, working a night shift. Her roommate said she worked at a hotel, and
+
+-- 9 --
+Trish hated the outdoors. The best place to stay was near his hotel on Park Ridge Road when we first arrived and the best place to stay in town, with his two cats. He's the first one who came here after
+------------ k = 50, temp = 0.7 -------------- 
+
+-- 0 --
+Rick grew up in a troubled household. After his aunt died of a heart attack, he fled for a long time. But when his father died, he began to develop a love for music and his father started to teach him to sing.
+
+-- 1 --
+Laverne needs to prepare something for her friend's party. He has a new costume to wear. She can't wait to see the new costume.
+
+They both know she's going to be a very tough opponent.
+
+"There's a chance
+
+-- 2 --
+Sarah had been dreaming of visiting Europe for years.
+
+"It always struck me that, when it came to travelling, people were looking at you like you were in a film," she says.
+
+"It was like taking a look at
+
+-- 3 --
+Gina was worried the cookie dough in the tube would be gross. She added that she will be making her own cookie dough and will be making a similar recipe for her own sandwich.
+
+"It's not a recipe for me, but it's something I love
+
+-- 4 --
+It was  my final performance in marching band.
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+
+-- 5 --
+Jim found an old disposable camera in the bottom of his junk drawer. The camera was broken into and found to be an old VHS tape recorder.
+
+The following day, the police raided the same store in downtown Baltimore. They found a VHS tape recorder with
+
+-- 6 --
+Ron started his new job as a landscaper today.
+
+"I was a little disappointed," he said. "It was a little more than just a career. I had just been working in the industry for a couple of years, and it was
+
+-- 7 --
+John and Billy became very skilled at beer pong. They loved the simplicity of the method, the way the beer was poured, the way the beer was smoked with a knife, and the way the beer was cooked with a stick. They also liked to
+
+-- 8 --
+Caroline was a student in medical school. She was a very gifted student, and had a lot to offer.
+
+"I thought I would like to do something differently, but I was told that if I didn't go into work,
+
+-- 9 --
+Trish hated the outdoors. He had lived in the mountains for more than six years when he stopped to work for the first time in years. But he'd lived in the mountains for two years when he stopped on a hike up
+------------ k = 50, temp = 1 -------------- 
+
+-- 0 --
+Rick grew up in a troubled household. He was abused on and off for a long time. He was always told that the only reason he got into a fight was to get the kids to leave their house—after he'd been separated for
+
+-- 1 --
+Laverne needs to prepare something for her friend's party.
+
+"That song should have been taken out of context," Shebb said. "It did. So maybe she didn't get it back or it gets buried. We'll get it."
+
+
+-- 2 --
+Sarah had been dreaming of visiting Europe for years. "I loved the freedom and the opportunity," she says. "I thought, 'This is amazing.' How could a mother want to be here in our lifetimes?"
+
+When asked if she
+
+-- 3 --
+Gina was worried the cookie dough in the tube would be gross.
+
+One night in 2005, a mother and a husband were on a hike down the road one day on a snowman's trail. They noticed something unusual in the road, and the man was
+
+-- 4 --
+It was  my final performance in marching band. For all the things I did I was doing the same in jogging. The only difference is that it was jogging which I did.
+
+Benedict Cumberley's first album: The
+
+-- 5 --
+Jim found an old disposable camera in the bottom of his junk drawer. He decided that it may be the end of his life.
+
+He picked up the old TV out of his trunk and ran it through a filter. He ran it again and again, and finally
+
+-- 6 --
+Ron started his new job as a landscaper today.
+
+"This house has gotten really old," he replied. "I've actually spent a lot of time at the garden and just thought about this house. I'm sitting here looking into this house
+
+-- 7 --
+John and Billy became very skilled at beer pong. We did all our talking and had a good time. The first time I ever got to hang out with Billy was at a wedding a few months ago. His party was all about beer and getting people
+
+-- 8 --
+Caroline was a student in medical school.
+
+"They got pregnant and they took her to their place of worship," Gorman recalled. "[As far as] we know, she didn't take her pills at first. The doctors don
+
+-- 9 --
+Trish hated the outdoors. And he's now living in her house. It's kind of like, "I think you might like this."
+
+RUSH: That's exactly why she is moving here. I mean,
+------------ k = 50, temp = 1.3 -------------- 
+
+-- 0 --
+Rick grew up in a troubled household.
+
+He was arrested in 2009 only for burglary at a nightclub, authorities said. In fact, on Christmas Eve 2003, police seized another Glock with its serial number for about five weeks longer along with
+
+-- 1 --
+Laverne needs to prepare something for her friend's party. So she and Darnell both head back home to Laverne Town from college (I've left out of the film). But then, they meet a very weird fellow (Kevin Neal) who
+
+-- 2 --
+Sarah had been dreaming of visiting Europe for years.
+
+"As the sun set and her heart was racing as we walked she asked one question: do you really want to go somewhere more remote?" recalled Ms Dyer, 45. "I can
+
+-- 3 --
+Gina was worried the cookie dough in the tube would be gross. "I made the first batch for fun. First, just put in some flour before adding in the cinnamon powder and then the sugar, and you should end up with it."AUSTIN,
+
+-- 4 --
+It was  my final performance in marching band. One was in Berlin after the end with the Band members at the back when we started practicing, and one was sitting right in the back of the bus (which has many buses in it's section),
+
+-- 5 --
+Jim found an old disposable camera in the bottom of his junk drawer. A few hundred dollars on paper. I took a look at it and then ran back to find the camera in need of repair.
+
+She also offered us $5 and one set from her boyfriend
+
+-- 6 --
+Ron started his new job as a landscaper today. At his wedding, he invited a few neighbors to join him to cook. You could imagine some might give this place an edge since you wanted only the best-loved and the best-behaved
+
+-- 7 --
+John and Billy became very skilled at beer pong. We had started to notice the trends quickly, and things have improved! The Pops' Brew House was started by former brewer Robert Aiken, formerly of the Brewers Guild of America-now at S
+
+-- 8 --
+Caroline was a student in medical school.
+
+The study was published in Archives of Neurology and Stroke, April 20-21, 2007; it does not deal with sexual health issues in any way other than the topic of obesity.
+
+-- 9 --
+Trish hated the outdoors. The heat made him feel like he had become a second nature, but he would never feel that way back — no matter how many miles his skin had covered the last 100 years.
+
+As with
